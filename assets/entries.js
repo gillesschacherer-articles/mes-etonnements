@@ -12,6 +12,15 @@
 
 const ENTRIES = [
   {
+    num: 68,
+    date: "2026-12-07",
+    title: "Cherche \"Homme\" providentiel désespérément",
+    themes: ["Économie et politique", "Intelligence collective et formation"],
+    summary: "Une quarantaine de candidats à la présidentielle se croient capables de sauver le pays, et beaucoup l’espèrent. Ce numéro explore ce mythe de l’Homme providentiel, ses risques et l’alternative d’un leadership collectif.",
+    pdf: "pdfs/68-cherche-homme-providentiel-desesperement.pdf",
+    debut: true,
+  },
+  {
     num: 67,
     date: "2026-11-10",
     title: "Le grand remplacement : la banalisation du mal",
