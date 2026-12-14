@@ -12,12 +12,12 @@
 
 const ENTRIES = [
   {
-    num: 68,
-    date: "2026-12-07",
-    title: "Cherche \"Homme\" providentiel désespérément",
-    themes: ["Économie et politique", "Intelligence collective et formation"],
-    summary: "Une quarantaine de candidats à la présidentielle se croient capables de sauver le pays, et beaucoup l’espèrent. Ce numéro explore ce mythe de l’Homme providentiel, ses risques et l’alternative d’un leadership collectif.",
-    pdf: "pdfs/68-cherche-homme-providentiel-desesperement.pdf",
+    num: 69,
+    date: "2026-12-14",
+    title: "Les mots-bâillons, ou l’art sournois de clore les débats",
+    themes: ["Société", "Économie et politique"],
+    summary: "Wokiste, escrologiste, gauchiste, islamo-gauchiste : ces mots-bâillons ferment le débat avant même qu’il commence. Ce numéro explore leur mécanique, l’écosystème qui les récompense, les bénéfices secrets que nous y trouvons, et les moyens d’y résister.",
+    pdf: "pdfs/69-les-mots-baillons-ou-l-art-sournois-de-clore-les-debats.pdf",
     debut: true,
   },
   {
@@ -306,7 +306,7 @@ const ENTRIES = [
     themes: ["Entreprise"],
     summary: "Collaboration et coopération sont employées comme synonymes, alors qu’elles désignent deux logiques différentes. Ce numéro montre ce que la confusion change dans les organisations et propose des pistes pour développer la coopération.",
     pdf: "pdfs/36-collaboration-ou-cooperation-simple-nuance-ou-diff.pdf",
-    debut: true,
+    debut: false,
   },
   {
     num: 35,
