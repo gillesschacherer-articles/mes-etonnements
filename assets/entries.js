@@ -18,7 +18,16 @@ const ENTRIES = [
     themes: ["Société", "Économie et politique"],
     summary: "Wokiste, escrologiste, gauchiste, islamo-gauchiste : ces mots-bâillons ferment le débat avant même qu’il commence. Ce numéro explore leur mécanique, l’écosystème qui les récompense, les bénéfices secrets que nous y trouvons, et les moyens d’y résister.",
     pdf: "pdfs/69-les-mots-baillons-ou-l-art-sournois-de-clore-les-debats.pdf",
-    debut: true,
+    debut: false,
+  },
+  {
+    num: 68,
+    date: "2026-12-07",
+    title: "Cherche « Homme » providentiel désespérément",
+    themes: ["Société", "Économie et politique"],
+    summary: "Près de cinquante candidats à la présidentielle de 2027, et des millions d’électeurs qui attendent celui ou celle qui réglera seul ce que personne n’a réglé. Ce numéro explore ce que nous attendons de l’Homme providentiel, pourquoi l’histoire finit mal, et le leadership collectif comme autre voie.",
+    pdf: "pdfs/68-cherche-homme-providentiel-desesperement.pdf",
+    debut: false,
   },
   {
     num: 67,
@@ -72,7 +81,7 @@ const ENTRIES = [
     themes: ["Économie et politique"],
     summary: "Le MEDEF et plusieurs candidats à l’élection présidentielle préconisent de baisser les charges patronales. Ce numéro interroge le mot « charges », examine les chiffres et des exemples comme le Danemark, et soutient que cette baisse creuse le déficit et présente de nombreux inconvénients cachés.",
     pdf: "pdfs/62-baisser-les-charges-une-fausse-solution-a-un-vrai.pdf",
-    debut: false,
+    debut: true,
   },
   {
     num: 61,
@@ -99,7 +108,7 @@ const ENTRIES = [
     themes: ["Climat et nature"],
     summary: "La canicule la plus intense jamais relevée en France met en lumière un angle mort : la destruction des puits de carbone, forêts, zones humides et sols. Ce numéro explique pourquoi il faut à la fois adapter et atténuer, et critique des choix politiques récents.",
     pdf: "pdfs/59-canicule-l-angle-mort-des-puits-de-carbone.pdf",
-    debut: false,
+    debut: true,
   },
   {
     num: 58,
@@ -189,7 +198,7 @@ const ENTRIES = [
     themes: ["Pensées"],
     summary: "Gagner du temps est devenu un mantra, mais accélérer ne nous en donne pas davantage. Ce numéro examine le prix de la frénésie, au travail, dans la vie privée et pour la planète, et défend la lenteur comme intelligence.",
     pdf: "pdfs/49-gagner-du-temps-une-obsession-deletere.pdf",
-    debut: false,
+    debut: true,
   },
   {
     num: 48,
@@ -306,7 +315,7 @@ const ENTRIES = [
     themes: ["Entreprise"],
     summary: "Collaboration et coopération sont employées comme synonymes, alors qu’elles désignent deux logiques différentes. Ce numéro montre ce que la confusion change dans les organisations et propose des pistes pour développer la coopération.",
     pdf: "pdfs/36-collaboration-ou-cooperation-simple-nuance-ou-diff.pdf",
-    debut: false,
+    debut: true,
   },
   {
     num: 35,
