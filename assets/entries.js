@@ -12,6 +12,24 @@
 
 const ENTRIES = [
   {
+    num: "70b",
+    date: "2026-12-29",
+    title: "Tordre l’Histoire pour Fabriquer des Alibis (2/2)",
+    themes: ["Société", "Économie et politique"],
+    summary: "Ce numéro poursuit avec sept nouveaux récits, des Gaulois au « rôle positif » de la colonisation. Comment fabrique-t-on un récit national magnifié, et qui en tire profit ?",
+    pdf: "pdfs/70b-tordre-l-histoire-pour-fabriquer-des-alibis-2-2.pdf",
+    debut: false,
+  },
+  {
+    num: "70a",
+    date: "2026-12-22",
+    title: "Tordre l’Histoire pour Fabriquer des Alibis (1/2)",
+    themes: ["Société", "Économie et politique"],
+    summary: "Ce numéro passe au crible huit récits historiques déformés, des pleins pouvoirs votés à Pétain aux 100 millions de morts du communisme. Pourquoi ces réécritures reviennent-elles sans cesse, et à qui servent-elles ?",
+    pdf: "pdfs/70a-tordre-l-histoire-pour-fabriquer-des-alibis-1-2.pdf",
+    debut: false,
+  },
+  {
     num: 69,
     date: "2026-12-14",
     title: "Les mots-bâillons, ou l’art sournois de clore les débats",
@@ -634,7 +652,7 @@ const ENTRIES = [
   },
 ];
 
-ENTRIES.sort((a, b) => b.num - a.num);
+ENTRIES.sort((a, b) => parseFloat(b.num) - parseFloat(a.num));
 
 /* Ordre des boutons de thème (les thèmes absents de cette liste passent à la fin) */
 const THEME_ORDER = [
